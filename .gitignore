@@ -1,0 +1,11 @@
+# Drupal ignore rules
+/core
+/vendor
+/modules/contrib
+/themes/contrib
+/profiles/contrib
+sites/*/settings.php
+sites/*/services.yml
+sites/*/files
+sites/*/private
+delco.sql
